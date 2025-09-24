@@ -1,0 +1,32 @@
+{
+  "name": "polybot-frontend",
+  "version": "1.0.0",
+  "description": "Frontend interface for PolybotCore smart contract",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .js,.jsx,.ts,.tsx",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ethers": "^6.15.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "wagmi": "^2.15.2",
+    "viem": "^2.26.3",
+    "@tanstack/react-query": "^5.62.2",
+    "@rainbow-me/rainbowkit": "^2.2.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^6.0.4",
+    "typescript": "^5.6.3",
+    "eslint": "^9.14.0",
+    "@typescript-eslint/eslint-plugin": "^8.15.0",
+    "@typescript-eslint/parser": "^8.15.0"
+  }
+}

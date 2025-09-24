@@ -1,0 +1,41 @@
+{
+  "name": "polybot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:unit": "hardhat test test/PolybotCore.test.js",
+    "test:advanced": "hardhat test test/PolybotCore.advanced.test.js",
+    "test:integration": "hardhat test test/PolybotCore.integration.test.js",
+    "test:performance": "hardhat test test/PolybotCore.performance.test.js",
+    "coverage": "hardhat coverage",
+    "node": "hardhat node",
+    "deploy:local": "hardhat ignition deploy ignition/modules/PolybotCore.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy-and-verify.js --network sepolia",
+    "deploy:goerli": "hardhat run scripts/deploy-and-verify.js --network goerli",
+    "deploy:mainnet": "hardhat run scripts/deploy-and-verify.js --network mainnet",
+    "deploy:polygon": "hardhat run scripts/deploy-and-verify.js --network polygon",
+    "deploy:arbitrum": "hardhat run scripts/deploy-and-verify.js --network arbitrum",
+    "verify": "hardhat run scripts/verify-contract.js",
+    "clean": "hardhat clean",
+    "generate-types": "node scripts/generate-types.js",
+    "postcompile": "npm run generate-types",
+    "lint:sol": "prettier --write 'contracts/**/*.sol'",
+    "lint:js": "prettier --write 'test/**/*.js' 'scripts/**/*.js'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^17.2.2",
+    "hardhat": "^2.22.0",
+    "prettier": "^3.6.2"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0"
+  }
+}
